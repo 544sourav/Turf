@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "turflocation": {
+      "latitude": 25.4531052,
+      "longitude": 78.6428421,
+      "latitudeDelta": 0.01,
+      "longitudeDelta": 0.01
+    },
+    "turfname": "Green Field Turf",
+    "timings": "6:00 AM - 10:00 PM",
+    "distance": 1.2,
+    "pricePerHour": 900,
+    "sportsAvailable": ["Football", "Cricket"],
+    "amenities": ["Parking", "Washroom", "Drinking Water"],
+    "rating": 4.3,
+    "isOpen": true
+  },
+  {
+    "id": 2,
+    "turflocation": {
+      "latitude": 25.4609055,
+      "longitude": 78.6405421,
+      "latitudeDelta": 0.01,
+      "longitudeDelta": 0.01
+    },
+    "turfname": "Champions Sports Arena",
+    "timings": "5:30 AM - 11:00 PM",
+    "distance": 2.0,
+    "pricePerHour": 1200,
+    "sportsAvailable": ["Football", "Badminton"],
+    "amenities": ["Parking", "Flood Lights", "Locker Room"],
+    "rating": 4.6,
+    "isOpen": true
+  },
+  {
+    "id": 3,
+    "turflocation": {
+      "latitude": 25.4642055,
+      "longitude": 78.6399421,
+      "latitudeDelta": 0.01,
+      "longitudeDelta": 0.01
+    },
+    "turfname": "Victory Play Zone",
+    "timings": "6:00 AM - 9:30 PM",
+    "distance": 2.6,
+    "pricePerHour": 800,
+    "sportsAvailable": ["Cricket", "Box Cricket"],
+    "amenities": ["Cafeteria", "Parking"],
+    "rating": 4.1,
+    "isOpen": false
+  },
+  {
+    "id": 4,
+    "turflocation": {
+      "latitude": 25.4615055,
+      "longitude": 78.6432421,
+      "latitudeDelta": 0.01,
+      "longitudeDelta": 0.01
+    },
+    "turfname": "Elite Football Turf",
+    "timings": "7:00 AM - 10:30 PM",
+    "distance": 1.8,
+    "pricePerHour": 1500,
+    "sportsAvailable": ["Football"],
+    "amenities": ["Parking", "Flood Lights", "Changing Room"],
+    "rating": 4.8,
+    "isOpen": true
+  },
+  {
+    "id": 5,
+    "turflocation": {
+      "latitude": 25.4687055,
+      "longitude": 78.6461421,
+      "latitudeDelta": 0.01,
+      "longitudeDelta": 0.01
+    },
+    "turfname": "City Sports Hub",
+    "timings": "6:00 AM - 11:30 PM",
+    "distance": 3.4,
+    "pricePerHour": 1100,
+    "sportsAvailable": ["Football", "Cricket", "Hockey"],
+    "amenities": ["Parking", "Cafeteria", "First Aid"],
+    "rating": 4.4,
+    "isOpen": true
+  },
+  {
+    "id": 6,
+    "turflocation": {
+      "latitude": 25.4499055,
+      "longitude": 78.6387421,
+      "latitudeDelta": 0.01,
+      "longitudeDelta": 0.01
+    },
+    "turfname": "Urban Kick Arena",
+    "timings": "5:00 AM - 10:00 PM",
+    "distance": 4.1,
+    "pricePerHour": 700,
+    "sportsAvailable": ["Football"],
+    "amenities": ["Parking", "Drinking Water"],
+    "rating": 3.9,
+    "isOpen": true
+  },
+  {
+    "id": 7,
+    "turflocation": {
+      "latitude": 25.4723055,
+      "longitude": 78.6509421,
+      "latitudeDelta": 0.01,
+      "longitudeDelta": 0.01
+    },
+    "turfname": "Pro Sports Complex",
+    "timings": "6:00 AM - 12:00 AM",
+    "distance": 5.0,
+    "pricePerHour": 1800,
+    "sportsAvailable": ["Football", "Cricket", "Badminton"],
+    "amenities": ["Parking", "Flood Lights", "Locker Room", "Cafeteria"],
+    "rating": 4.9,
+    "isOpen": true
+  }
+]
